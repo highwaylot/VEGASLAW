@@ -63,3 +63,13 @@ everything in the "Dec 28" block before scripting.
 | Story Cowles was Epstein's paralegal | FACT (testimony) | [Raw Story via Miami Herald](https://www.rawstory.com/epstein-paid-deputy-jail-report/) |
 | Cowles is a Fanjul nephew; 159 jail visits; "kompromat" | UNVERIFIED, DO NOT USE | Reddit only |
 | 160th SOAR spotted by a cruise ship heading to Cuba | UNVERIFIED | Only a cruise-ship photo of USS Hershel "Woody" Williams off Cuba ([La Patilla](https://lapatilla.com/2026/12/25/crucero-fotografia-buque-militar-eeuu-costa-cuba/)); Marines/drills at Guantánamo ([Star-Advertiser](https://www.staradvertiser.com/2026/12/22/breaking-news/u-s-holds-drills-near-guantanamo-bay-as-cuba-tensions-rise/)) |
+
+## Pass 3 (2026-12-28)
+
+| Claim | Status | Source |
+|---|---|---|
+| Madison's Oct 27, 1810 proclamation annexed West Florida; he knew military action needed Congress, which wasn't sitting; told it in December; Congress approved in January | FACT | [Republic of West Florida: Wikipedia](https://en.wikipedia.org/wiki/Republic_of_West_Florida), [Proclamation text](https://loveman.sdsu.edu/docs/1810Proclamationonwestflorida.pdf), [Miller Center](https://millercenter.org/node/2014) |
+| Moa Bay Mining was a subsidiary of what is now Freeport-McMoRan when nationalised | FACT (secondary) | [Mining.com](https://www.mining.com/web/sherritt-ceo-undaunted-trumps-tightening-embargo-cuba/) |
+| Moa Bay certified claim $88,349,000; ranks 3rd of 5,913 by value | FACT (secondary, US-Cuba Trade & Economic Council) | [Latin Times](https://www.latintimes.com/cuba-seized-their-mines-1960-now-two-american-bidders-want-them-back-598589) |
+| Claim now held by Citigroup | CLAIM ⚠ (conflicts with Rio Times) | Latin Times |
+| Sep 23, 2026 interim consent agreement: fees to Moa Bay, no Title III suits over approved shipments; fuel licence Oct 20; second licence still needed | CLAIM ⚠ (single outlet) | [Rio Times](https://www.riotimesonline.com/sherritt-fuel-license-cuba-moa-2026/) |

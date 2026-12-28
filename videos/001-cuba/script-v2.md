@@ -12,7 +12,7 @@ On the night of December 28th, American jets bombed a shipyard in Havana.
 
 The shipyard is called Granma.
 
-*Granma* is a boat. A small yacht that Fidel Castro and eighty-one other men crammed onto in Mexico in 1956, to sail to Cuba and start a revolution.
+*Granma* refers to a boat. A small yacht that Fidel Castro and eighty-one other men crammed onto in Mexico in 1956, to sail to Cuba and start a revolution.
 
 Seventy years later, almost to the month, the United States bombed a place named after the boat that started the revolution the US has been trying to undo ever since.
 
@@ -96,6 +96,10 @@ But they're one family. To see what's really going on, you have to go back two h
 
 Think of it as a ledger. A running record of who owns what, and who owes whom.
 
+1810\. James Madison, the man who drafted much of the Constitution, is president. American settlers in Spanish West Florida rebel, and Madison declares the territory part of the United States. He knows he needs Congress to send in the military. Congress isn't in session, so he issues the order anyway and tells them in December.
+
+Within a decade, Spain has given up the rest of Florida too.
+
 1823\. The Monroe Doctrine. The US tells Europe to stay out of the Americas. Cuba sits ninety miles off Florida.
 
 1898\. The *Maine* explodes in Havana harbour and kills two hundred and sixty-six sailors. The Navy blames a Spanish mine, and within two months the US is at war with Spain.
@@ -129,6 +133,18 @@ One of its goals is stopping "hostile foreign incursion or ownership of key asse
 Ownership. In a document about security.
 
 Then 2026. Venezuela's president is removed, and its oil stops reaching Cuba. Sanctions on its state oil company in June, more on its energy and finance sectors on December 19th. The bombs on the 28th.
+
+And there's something in the ground. At the eastern end of the island there's a mine called Moa. It digs up nickel and cobalt, metals that go into batteries and jet engines. Half of it belongs to a Canadian company called Sherritt. The other half belongs to the Cuban state.
+
+In May, the US widened its sanctions. That same week Sherritt pulled out, and by June the mine had stopped.
+
+Also in May, an investment firm run by the family of Ray Washburne agreed early terms that could give it control of Sherritt: fifty-five percent. Washburne is a Republican fundraiser who ran a federal investment agency in Trump's first term. He says nobody in the administration helped set it up. ⚠ (fundraiser label)
+
+Before 1960, the land at Moa belonged to an American company, Moa Bay Mining. Its claim is one of those five thousand nine hundred and thirteen. Eighty-eight million dollars, one of the biggest on the list. ⚠
+
+In September, Sherritt signed a deal with the holder of that claim. Approved shipments to the mine can go ahead, Moa Bay gets paid fees, and it agrees not to sue. ⚠ (one outlet's account; reports also differ on who holds the claim today)
+
+So a claim from 1960 is earning money in 2026.
 
 Take away the drones, the files and the strategy, and this is what's left: who owns what, and who gets to use force to keep it that way.
 
