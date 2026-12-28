@@ -30,13 +30,13 @@ Cuba's president says one person was hurt and there was a small fire. He called 
 
 The official reason has a hole in it. The AP looked at the photos Trump posted and said you can't tell what those drones could do, or whether they could reach the US at all. And in May, the same officials who leaked the drone story said Cuba is not a 1962-level threat.
 
-So the reason you were given can't carry the weight of the bombs. By morning, everyone had a better one.
+So the official reason doesn't really explain the bombs. And by morning, people had started filling that gap with their own theories.
 
 [trail off]
 
 ## 2. The files
 
-The most popular one is that it's a distraction.
+The most popular theory is that the strike was a distraction.
 
 Daniel Goldman, a Democratic congressman, said the strike was a ploy to pull attention away from what's still in the Epstein files. That's his claim, from a political opponent, with no document behind it.
 
