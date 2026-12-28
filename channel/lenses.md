@@ -6,6 +6,12 @@ Every video is read through three layers, in this order:
 2. **The Esoteric** (echoes, dates, places, symbols): the texture
 3. **The Game** (strategy): the bow tie, used only to close the video
 
+**The channel's core principle:** the lenses are veils. Videos walk the viewer
+through them, then show that none reaches the material core: **capital and
+empire**, meaning who owns what, and who uses force to keep it. The symbols become
+the method ("veiled in allegory, illustrated by symbols"), and the reveal is
+what's under the veil.
+
 These are interpretive frames, a way of *reading* events, never a claim that
 lodges or occultists are steering them. That line is what separates the channel
 from conspiracy content.

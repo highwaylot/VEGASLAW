@@ -1,153 +1,136 @@
-# Outline v1: Cuba
+# Outline v2: Cuba
 
-Working title: **"Same Water"**. The thesis runs underneath: *Cuba has always been
-decided at sea.* Target: ~17 min. The format follows `channel/style-guide.md`:
-**bold** = say as written, plain = paraphrase, `[riff]` = talk freely.
+Working title: **"Same Water"**. Target: ~17 min. The format follows
+`channel/style-guide.md`: **bold** = say as written, plain = paraphrase,
+`[riff]` = talk freely, ⚠ = verify before recording.
 
-Facts are drafted from research pass 1 (Dec 28). Anything moving is flagged ⚠.
+## The core principle
+
+**Every lens people use on this story (the drones, the symbols, the files, even the
+strategy) is a veil. Each one is interesting. None reaches the core, and the core
+is capital and empire.**
+
+The video *performs* the misdirection. Acts 1–2 lead the viewer through the
+seductive readings and let each one land… then pull it away. Act 3 lifts the veil:
+it's the same ledger, from 1823 to 2026. The esoteric layer isn't thrown out; it
+becomes the *method*. Masonry's own definition is "veiled in allegory, illustrated
+by symbols", and the video is about what's under the veil.
 
 ---
 
-## 0. Cold open (~0:45)
+## ACT 1: THE SURFACE
 
-[ARCHIVE: night-vision / harbour footage] [TEXT: 28.12.2026 — 02:00]
-
+### 0. Cold open (~0:45)
+[ARCHIVE: harbour at night] [TEXT: 28.12.2026 — 02:00]
 **Two in the morning. Havana Harbour.**
 Thirty-two bombs, if you believe the man who ordered them ⚠… four warehouses, if
 you believe the men who flew them.
 [beat]
-**This isn't the first time something has gone off in this water.**
-[ARCHIVE: USS Maine wreck, 1898]
-[trail off]
+**And within an hour, everyone had a theory.**
+[trail off] [TITLE CARD]
 
-[TITLE CARD]
-
-## 1. The strike (~2:00)
-
-- F-35s, launched from outside Cuban airspace. The target was a naval shipyard and
-  a military-industrial site in Casablanca, across the bay from Old Havana. ⚠
-  Stated aim: Cuba's "drone and missile program".
+### 1. The official story: veil one (~2:00)
+- F-35s, a shipyard and a military-industrial site in Casablanca, across the bay. ⚠
+- The reason given: drones and missiles. The AP can't confirm there's a missile
+  programme. US officials said in May it's no 1962. ⚠
 - Díaz-Canel: one injured, a small fire. "Limited but completely unjustified."
-- Trump: no more strikes planned… *unless* they retaliate.
-- [riff: the AP couldn't confirm Cuba even *has* a missile programme. US
-  officials said back in May it's no 1962. So what was actually hit?]
-- **The name on the target is worth a pause.** ⚠ (confirm "Granma")
-  [ARCHIVE: the Granma yacht, 1956] *Granma* is the boat Castro came in on.
-  Seventy years ago this month.
-  [trail off]
+- **So if it wasn't about the drones… what was it about?**
 
-## 2. The squeeze (~3:00)
+## ACT 2: THE VEILS
 
-The year before the bombs. That's the real attack.
+Each section opens with full conviction and ends on a turn: *"…but that's not it
+either."* That turn is the rhythm of the video.
 
-[MAP: tankers turned around, Venezuela → Cuba lines going dark]
-- Dec 2025: tankers seized. Jan 3: Maduro taken, and the oil stops. Then Mexico's.
-- Blackouts. Island-wide, twice in March. Food. [B-ROLL: dark Havana skyline]
-- Feb: the speedboat. Four dead off Villa Clara. Havana says it was an armed
-  infiltration from Florida. ⚠ (Cuba's account)
-- Feb 26: the tap turns back on, a little. *Licensed* oil. [riff: a tap you can
-  turn on is a tap you can turn off. That's the point of a tap.]
-- June: they sanction the state oil company. Talks, quietly, the whole time.
-- Dec 19: more sanctions. Dec 24: a ship off the north coast. Dec 27: the
-  Caribbean nations offer to mediate.
-- **Dec 28: the bombs.**
+### 2. The symbols: veil two (~3:00)
+- [ARCHIVE: USS Maine, 1898] The same harbour, 1898. An explosion nobody explained,
+  and a war.
+- [ARCHIVE: Granma yacht] The target's name, ⚠ seventy years on from the boat.
+- The 28th of December: the Day of the Holy Innocents. ⚠
+- The flag: designed in New York in 1849 by exiles around López; the triangle read as
+  Masonic. Céspedes and Martí, both Masons. ⚠
+- [riff: Pike, the Scottish Rite, and the French occultist he copied, Éliphas Lévi.
+  Lévi's two pillars. Ninety miles of water as the doorway.]
+- **It's beautiful. It's eerie. And it explains nothing.**
+  [riff: symbols don't drop bombs. Someone signs the order, and someone profits.]
+
+### 3. The files: veil three (~2:00)
+- The Epstein files: a congressman calls the strike a distraction. ⚠ (his claim)
+- The JFK files: Cuba sits at their heart, and they were opened in 2025. ⚠
+- **Whoever holds the files holds the timing.** Maybe.
+- [riff: but a distraction theory still treats the bombs as noise. What if the
+  bombs are the signal and the scandal is the noise?]
+- **…but that's not it either.**
+
+### 4. The game: veil four (~2:00)
+- The squeeze, then the small strike. The threat as the real weapon. "Don't
+  retaliate, or else": the next move handed to Havana, and it's a bad one.
+- Cuba's board: survive, call Moscow and Beijing, make itself expensive to finish.
+- [riff: it's clever, it's clean, it's how the think tanks talk about it.]
+- **But a game needs a prize. Nobody talks about the prize.**
+
+## ACT 3: THE CORE
+
+### 5. The ledger (~4:30)
+Drop the veils. Slow down. Straight history, plain voice.
+[B-ROLL: an old ledger book, pages turning] This is the spine of the video.
+
+- **1823: the Monroe Doctrine.** The hemisphere declared a sphere of influence.
+- **1898:** the *Maine*, then a war, and Spain leaves… and the US arrives.
+- **1901: the Platt Amendment.** Written in Washington, put into Cuba's constitution;
+  the convention passed it by a single vote, under pressure. The right to intervene.
+  Guantánamo. [riff: still there, still leased.] ⚠ (vote count)
+- **The sugar decades.** US capital in the mills, the land, the utilities. ⚠ (find a
+  solid ownership figure from an economic history source) Batista. The casinos.
+- **1959–60.** The revolution. Washington cuts the sugar quota *first*, in July 1960.
+  Cuba answers with Law 851, July 6, 1960, and nationalises: sugar companies,
+  refineries, banks. ⚠ (order and dates)
+- **The embargo is a property dispute.** The US government certified thousands of
+  claims for seized American property. ⚠ (FCSC: number and value) Helms-Burton
+  (1996) writes it into law: the embargo lifts when the property question is settled
+  on Washington's terms. ⚠ (exact conditions)
+- **December 2025: the "Trump Corollary" to the Monroe Doctrine.** The national
+  security strategy says it, in so many words: no "hostile foreign… ownership of key
+  assets" in the hemisphere. [riff: two hundred years apart, the same doctrine, and
+  now it has a sequel with his name on it.] [NPR](https://npr.org/2025/12/09/nx-s1-5633261/white-house-calls-national-security-strategy-trumps-version-of-the-monroe-doctrine)
+- **2026: oil.** Venezuela's taken; Cuba's starved of it. Resources, routed by force.
+- **And the sugar comes home.** The Fanjuls: 90,000 acres taken in 1959, now the
+  world's largest cane refiner. March 2026: the president names them while talking
+  about "the honor of taking Cuba". ⚠ (transcript)
   [beat]
-  [riff: one day after someone offered to talk. Coincidence? You decide.]
+  **That's not a conspiracy. That's a property deed.**
 
-## 3. The Craft (~3:30)
+### 6. What the veils are for (~1:30)
+- Go back through them, fast: the drones, the symbols, the files, the game.
+- **Each one gives you something to argue about… so you don't look at the deed.**
+- Fairness beat: Havana's own record is real too: the repression, the shortages that
+  predate the blockade. [riff: you can believe all of that and still see that the
+  island's fate was never Cuba's to decide alone.] *Keep this: it makes the thesis
+  bulletproof.*
 
-The turn into the deeper layer. Keep it unhurried.
-
-- **Look at the flag.** [B-ROLL: Cuban flag, slow push on the triangle]
-- Designed in 1849. Not in Cuba: in New York, by exiles around Narciso López.
-  The triangle is widely read as Masonic. Céspedes, who started the war of 1868,
-  was a Mason. So was Martí, the man on the money. ⚠ (verify Martí's lodge)
-- **And it arrived the way everything here arrives: by boat.** 1850, Cárdenas.
-  López lands from America, backed by Southerners who wanted Cuba as a slave
-  state. A sugar state.
-- [riff: this is Albert Pike's world, the same era and the same South. Pike, the
-  Confederate general who wrote the Scottish Rite's bible… and who copied
-  much of it from a French occultist named Éliphas Lévi.] Don't link Pike to López
-  directly. Just let them stand in the same room.
-- Lévi's whole system comes down to **two pillars**. Two opposing forces at the
-  temple door, and everything stands on the balance between them.
-  [MAP: Key West ↔ Havana, 90 miles] **Two pillars. Ninety miles of water as the
-  doorway.**
-- Fair-play beat: some historians say "the Masons made Cuba" is mostly myth;
-  plenty of lodges stayed loyal to Spain. [riff: and that's fine. Symbols don't
-  need a conspiracy to mean something.]
-- *Solve et coagula*, the alchemists' motto: dissolve, then put it back together.
-  **A year of dissolving. And now… the putting back together. But into what?**
-
-## 4. Who benefits (~3:30)
-
-- **Follow the sugar.** [ARCHIVE: Cuban cane fields, 1950s]
-- The Fanjuls. Sugar dynasty, about 90,000 acres taken in 1959, plus mansions and art.
-  Rebuilt in Florida: Florida Crystals, Domino. The largest cane sugar refiner on
-  earth.
-- [riff: famous for giving to both parties… the lore, Clinton, the phone call.
-  Keep it light; check the details first.]
-- **March 16, 2026:** Trump, talking about Cuba's future, names them. They want to
-  go back after fifty years. Same remarks: "the honor of taking Cuba". ⚠ (transcript)
-- Property claims: Helms-Burton Title III lets exiles sue over confiscated
-  property. ⚠ (find their case) [riff: billions in old claims, Bacardi, the
-  corporations, all sitting on paper, waiting for a different government.]
-- **August 2026: the patriarch, Alfonso Fanjul Jr., dies at 89.**
+### 7. The bow tie (~1:00)
+[B-ROLL: Masonic pillars → crossfade to the Straits]
+- Lévi's two pillars. Everything held up by balance.
+- The strategists' word for a balance nobody chose: **equilibrium.**
+- **But this was never a balance between two powers. It's a balance sheet.**
   [beat]
-  **Four months later, the bombs.**
-  [trail off] (say nothing more; it's an echo, not an accusation)
-- Others on the board: tourism, Florida votes, Rubio in the room. ⚠
-
-## 5. The files (~2:30)
-
-- **Whoever holds the files holds the timing.**
-- The Epstein files: a congressman says the strike is a distraction from what's
-  still unreleased. ⚠ That's *his* claim. [riff: we don't know. But notice how
-  often the loud thing happens next to the quiet thing.]
-- The *other* files. [ARCHIVE: JFK, Oswald leaflet "Fair Play for Cuba"] Cuba is
-  at the heart of the Kennedy files: the plots against Castro, Operation
-  Mongoose… opened in 2025. ⚠ (what did the 2025 release say on Cuba?)
-- The Craft line: *veiled in allegory, illustrated by symbols*. That's how Masons
-  define their own order. **Power works the same way: what's shown, what's held
-  back, and when.**
-
-## 6. Havana's move (~1:30)
-
-- Cuba can't win a fight. So what can it do?
-- Survive. Call friends: Russia, China, Iran. Make itself expensive to finish.
-  Three hundred drones spread across the island ⚠ (anonymous US intel): if it's
-  true it's a shield, if it's inflated it's an excuse. **Either way, it works for
-  somebody.**
-- [riff: the "don't retaliate or else" line means any Cuban response becomes
-  Cuba's fault. They've been handed the next move… and it's a bad one.]
-
-## 7. The bow tie (~1:30)
-
-[B-ROLL: the two pillars, Masonic temple doorway → crossfade to the Straits]
-- Back to the pillars. Washington pushes. Havana holds. Neither can finish it,
-  and neither can walk away.
-- So it settles into a balance nobody chose.
-- **Lévi had a word for that. The strategists use the same one.**
-  [beat]
-  **Equilibrium.**
-- **The only question is who tips it… and whether they come by sea.**
+  **And the island has always been on the wrong side of it.**
   [trail off → black]
 
 ---
 
 ## Reels (30–60 s, vertical)
+1. **"Every theory is a veil"**: drones → symbols → files → the deed.
+2. **"Same water"**: 1898 *Maine* → 2026 strike.
+3. **"The embargo is a property dispute"**: Law 851 → certified claims → Helms-Burton.
+4. **"Follow the sugar"**: the Fanjuls, 1959 → 2026.
+5. **"Monroe has a sequel"**: 1823 → the Trump Corollary.
 
-1. **"Same water"**: 1898 *Maine* → 2026 strike, same harbour.
-2. **"The boat's name"**: *Granma*, 1956 → the 2026 target. ⚠ (only if the name holds)
-3. **"The flag was made in New York"**: Masonic triangle, López, landing by sea.
-4. **"Follow the sugar"**: the Fanjuls, 1959 → March 2026 → August → December.
-5. **"A tap you can turn off"**: the oil blockade as the real attack.
-
-## Before scripting
-
-- [ ] Wait 2–4 days for the strike details (count, target name, casualties) to settle
-- [ ] Trump's Mar 16 transcript; the Fanjul lawsuit docket; Forbes donation figure
-- [ ] Martí's and Céspedes's lodges; López's backers
-- [ ] JFK 2025 release: the Cuba material
-- [ ] Epstein: what is actually still unreleased as of Dec 2026
-- [ ] Host: watch/clip footage for the cold open and the archive cues
+## Research needed for Act 3 (it carries the thesis, so it must be airtight)
+- [ ] US ownership share of Cuban sugar, land and utilities in the 1950s (economic history source)
+- [ ] Platt Amendment: the convention vote and its terms; the Guantánamo lease
+- [ ] July 1960 order: sugar-quota cut → Law 851 → nationalisations
+- [ ] FCSC certified claims: count and dollar value
+- [ ] Helms-Burton: conditions for lifting the embargo; Title III suits
+- [ ] The NSS text on the Trump Corollary: any Cuba language
+- [ ] Trump Mar 16 transcript; Fanjul lawsuit docket
+- [ ] Strike details once settled (count, target name, casualties)
