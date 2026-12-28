@@ -3,6 +3,32 @@
 Raw thinking, not script. Every item here needs verification before it goes on
 air (see tags in `channel/style-guide.md`).
 
+## The Craft layer (see `channel/lenses.md`)
+
+- **The flag is a Masonic object.** It was designed in 1849 by exiles in New York
+  around Narciso López, with Miguel Teurbe Tolón and Cirilo Villaverde. The
+  triangle is widely read as Masonic. *Design is FACT; the Masonic reading of
+  the colours is ECHO.* [Wikipedia](https://en.wikipedia.org/wiki/Flag_of_Cuba),
+  [FOTW](https://crwflags.com/fotw/flags/cu_h.html)
+- **And it arrived by sea.** First raised at Cárdenas in May 1850, when López
+  landed from the US, backed by Southern annexationists who wanted Cuba as a
+  slave state. That's Pike's world and Pike's era. *López landing is FACT;
+  verify the backers; don't imply Pike was personally involved.*
+- **The founders.** Céspedes, who lit the 1868 independence war, and Martí were
+  Masons. *Verify Martí's lodge.* Counterpoint: an academic thesis argues that
+  "Masons made Cuba" is largely myth, since many lodges stayed loyal to Spain.
+  Use it to be the fair channel. [Thesis, CORE](https://core.ac.uk/download/481434471.pdf)
+- **The two pillars.** Washington and Havana, 90 miles apart, with the Florida
+  Straits as the doorway between them. For 160+ years every crisis has passed
+  through that doorway.
+- **Rough ashlar.** A year of blockade as blows on a stone. What shape is
+  Washington trying to cut?
+- **Solve et coagula.** Blockade dissolves the system (fuel, power, food), and the
+  strike is the moment of recombination. The question is: into what?
+- **Still to check:** the Gran Templo Nacional Masónico in Havana (the 1950s
+  Masonic temple with the globe on top) as visual b-roll; the status of
+  Freemasonry under the Castro government.
+
 ## Echoes (the esoteric layer)
 
 - **Havana Harbour, again.** In 1898 the USS *Maine* exploded in Havana Harbour.
@@ -46,6 +72,14 @@ air (see tags in `channel/style-guide.md`).
   outside sponsors (Russia, China, Iran), and making itself costly to attack
   (dispersed drones = deterrence by being hard to destroy). The drone claim
   works either way: if true, it's deterrence; if inflated, it's justification.
+
+## The bow tie (last 60–90 seconds)
+
+Return to the two pillars. Two powers each make their best move against the
+other, and the result is a balance neither wanted: Cuba can't break out,
+Washington can't finish it. Lévi called that balance the law everything rests
+on. Strategists call it the same word. End on *equilibrium*, said once, and the
+open question of who tips it next.
 
 ## Possible thesis lines (pick one)
 
