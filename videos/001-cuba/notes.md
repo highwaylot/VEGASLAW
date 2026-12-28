@@ -73,6 +73,56 @@ air (see tags in `channel/style-guide.md`).
   (dispersed drones = deterrence by being hard to destroy). The drone claim
   works either way: if true, it's deterrence; if inflated, it's justification.
 
+## Who benefits (the deeper look)
+
+**The Fanjuls: the sugar family.**
+- Spanish-Cuban sugar dynasty; ~90,000 acres, mansions and art confiscated
+  after 1959. *FACT* [Inquirer obit](https://www.inquirer.com/obituaries/obit-alfonso-fanjul-jr-20260814.html), [Wikipedia](https://en.wikipedia.org/wiki/Fanjul_family)
+- Rebuilt in Florida: Florida Crystals, Domino, American Sugar Refining, the
+  biggest cane refiner in the world. *FACT* [Wikipedia](https://en.wikipedia.org/wiki/Fanjul_family)
+- Long famous for donating to *both* parties; the Clinton era is part of the lore.
+  Reported $7M+ to Trump committees since 2016 (Forbes, via secondary). *CLAIM; find the Forbes original.*
+- **Mar 16, 2026:** Trump names the family while talking about Cuba's future:
+  they "want to visit it again after 50 years", and in the same remarks he talks
+  about "the honor of taking Cuba". *FACT (secondary); get the transcript.* [CiberCuba](https://en.cibercuba.com/noticias/2026-03-16-u1-e208933-s27061-nid323321-trump-menciona-familia-fanjul-al-hablar-futuro-cuba)
+- Reported US lawsuits seeking compensation for the nationalisations. *CLAIM;
+  find the docket.* Likely under **Helms-Burton Title III**, which lets owners of
+  confiscated property sue anyone "trafficking" in it. *Verify the case.* [The Militant](https://themilitant.com/2026/07/24/ch-sugar-run-by-sugar-barons-who-fled-cuba-in-1959/)
+- **Alfonso "Alfy" Fanjul Jr. died Aug 3, 2026**, aged 89. Four months later, the
+  strike. His Palm Beach mansion is listed at $120M. *FACT; an ECHO for the
+  script. Don't imply cause.* [CiberCuba](https://en.cibercuba.com/noticias/2026-12-02-u1-e135253-s27061-nid347137-mansion-fallecido-magnate-cubano-alfonso-fanjul)
+- Sugar is how Cuba began: the colonial sugar economy, slavery, the US
+  annexationists López relied on. The sugar family's return would close a 170-year
+  loop. *ECHO*
+
+**Others on the board** (research each before using):
+- **Other exile property claims:** Bacardi (rum), and the old US corporate
+  claims certified by the Foreign Claims Settlement Commission. Billions on paper.
+- **Tourism and real estate:** "Tourism potential" in Trump's remarks. Who's
+  positioned for a post-regime Havana?
+- **Florida politics:** Rubio as Secretary of State, the Cuban-American vote. Trump
+  says Rubio spoke to Cuban leaders after the strike. [NBC](https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709/rcrd125754)
+- **Russia, China, Iran:** they lose a forward post, or gain a martyr.
+
+## The files
+
+Two kinds of files hang over this island.
+
+- **The Epstein files.** Rep. Daniel Goldman claims the strike is a ploy to
+  distract from the remaining Epstein documents. *CLAIM (partisan). Present it
+  as a claim, then ask the question, don't answer it.* [Fox live](https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba)
+  Context: DOJ said in Jan 2026 its release was complete (3M documents); critics
+  dispute that. [Al Jazeera](https://www.aljazeera.com/news/2026/1/30/us-department-of-justice-releases-three-million-new-epstein-documents),
+  [OPB](https://www.opb.org/article/2026/01/02/epstein-files-release-breeds-more-conspiracy-theories-even-less-trust/)
+  *Verify what is actually outstanding as of Dec 2026.*
+- **The JFK files.** Cuba sits at the centre of them: Oswald's "Fair Play for
+  Cuba", the CIA plots against Castro, Mongoose. Trump ordered them released in
+  2025. *Research the 2025 releases on the Cuba material.* A strike on Havana
+  in the year the JFK files' Cuba pages are open… *ECHO*
+- **The thread:** whoever holds the files holds the timing. That's the line
+  that ties the Craft (what's hidden, what's revealed: veiled in allegory,
+  illustrated by symbols) to the Game (information as leverage).
+
 ## The bow tie (last 60–90 seconds)
 
 Return to the two pillars. Two powers each make their best move against the

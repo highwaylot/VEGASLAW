@@ -1,6 +1,6 @@
 # 001: Cuba
 
-**Status:** research pass 1 done (2026-12-28). Waiting on the host to choose the angle.
+**Status:** outline v1 drafted (2026-12-28). Script after strike facts settle.
 
 **Topic:** The December 28, 2026 US strikes on Havana harbour, and the year of
 pressure that led to them.
@@ -15,4 +15,4 @@ It's told through the island's recurring history at sea and in Havana Harbour.
 **Files**
 - `research/sources.md`: dated timeline with sources and verification status
 - `notes.md`: historical echoes, strategy reads, thesis options
-- `outline.md`: next, once the host picks a thesis
+- `outline.md`: v1, 15–20 min, plus reel cut-downs

@@ -38,11 +38,23 @@ Every claim in a script is tagged in `factcheck.md` as one of:
 The dot-connecting is the channel's edge. The labels keep it from turning into
 misinformation, which also protects the channel from strikes and demonetisation.
 
-## Script format
+## Script format: written to be talked, not read
 
-- VO lines in plain text, one sentence per line.
+The host reads loosely and ad-libs. Scripts are a **runway, not a cage**.
+
+- **Anchor lines** in bold. These are the few lines worth saying as written:
+  the hook, the turns, the closer. Everything else is paraphrase-able.
+- **Loose lines** in plain text: short, conversational, half-finished on
+  purpose. Fragments are fine. Ellipses mark where a thought can drift…
+- `[trail off]` means leave it hanging; the edit can cut to b-roll.
+- `[riff: …]` is a prompt for the host to talk freely, plus the facts they
+  might reach for. It is never scripted.
 - `[B-ROLL: …]`, `[TEXT: …]`, `[MAP: …]`, `[ARCHIVE: …]`, `[beat]` cues inline.
-- Target ~140 words per spoken minute.
+- Say every fact softly enough to ad-lib around, but a FACT tag means the
+  number or name must stay exact.
+- Length: **15–20 min** long-form (~2,100–2,800 spoken words incl. riffs),
+  plus **reels** (30–60 s vertical cut-downs, one idea each, listed in
+  `publish.md`).
 
 ## Workflow per video
 
