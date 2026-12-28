@@ -45,6 +45,22 @@ hits something."
 
 Read it out loud. If you wouldn't say it to a friend, rewrite it.
 
+## Learned from the host's edits (Cuba draft 1)
+
+- **No narrator commentary on the script itself.** Cut lines that vouch for a
+  line ("That's all true. I checked."), explain a joke ("Not the Moroccan one."),
+  explain a contrast the listener already got ("Those two things can both be
+  true…"), repeat a hedge that's already been made ("I'm telling you it was
+  said, not that it's true."), or announce a change of tone ("I'm going to stop
+  being funny"). Do the thing; don't describe doing it.
+- **Say it once.** If a sentence restates the one before it in other words,
+  cut it.
+- **Lenses shape the writing; they're never the subject.** No Masonic, esoteric
+  or game-theory explainers. The Craft lives in structure and imagery: darkness
+  and light, the blindfold coming off, pairs of opposites, a stone shaped by
+  blows. The esoteric lives in echoes left unexplained. Game theory lives in the
+  verbs: moves, threats, who goes next. Never name the frameworks.
+
 ## Production marks (kept from earlier)
 - `[trail off]`: a spot where the host can let a thought hang and the edit cuts away.
 - `[B-ROLL: …]`, `[ARCHIVE: …]`, `[MAP: …]`, `[TEXT: …]`: edit cues, kept sparse.
