@@ -42,3 +42,24 @@ everything in the "Dec 28" block before scripting.
 - [ ] Humanitarian picture: blackouts, migration numbers, food
 - [ ] Talks track: who negotiated in 2026, and what was on the table
 - [ ] Verify the historical echoes in `../notes.md` against primary sources
+
+## Who benefits, pass 2: claims from an r/politics thread (checked 2026-12-28)
+
+| Claim | Status | Source |
+|---|---|---|
+| Sherritt (Canada) owns 50% of Moa Nickel S.A. with the Cuban state; Moa mines nickel + cobalt; refined in Fort Saskatchewan, Alberta | FACT | [Nacionale](https://www.nacionale.com/en/articles/who-mines-cuba-cobalt-sherritt-international-moa-nickel-us-strike), [Wikipedia](https://en.wikipedia.org/wiki/Sherritt_International) |
+| Sherritt suspended its Cuban role May 7 after a May executive order widened sanctions; US sanctioned Moa Nickel the same day; idle since June | FACT (verify in Reuters/AP) | [Nacionale](https://www.nacionale.com/en/articles/who-mines-cuba-cobalt-sherritt-international-moa-nickel-us-strike) |
+| Gillon Capital (Ray Washburne's family office) agreed preliminary, nonbinding terms in May for warrants that could give it 55% of Sherritt; Washburne ran OPIC under Trump 2017–19 | FACT (via AP) | [GV Wire, Dec 28](https://gvwire.com/2026/12/28/ex-trump-advisers-firm-seeks-control-of-canadian-mining-co-with-stake-in-cubas-cobalt-industry/) |
+| Washburne denies the administration helped arrange it | CLAIM (his) | GV Wire |
+| Competing bid tied to Albert Huddleston | CLAIM ⚠ | CiberCuba reports "a second group of American investors"; Huddleston not confirmed |
+| Sherritt circular: Gillon nominee gets a board seat if Treasury grants an emergency licence to restart; also discusses a permanent licence for shipments to the US | CLAIM ⚠ | Reddit only; find the circular on SEDAR+ |
+| Sherritt's Dec 18 update: seeking US authorisation to resume in early 2027 | FACT (verify) | Nacionale |
+| **Moa Bay Mining Co. holds a certified Helms-Burton claim; on Sep 23 Sherritt signed a provisional deal letting approved shipments proceed in exchange for fees, with Moa Bay agreeing not to sue** | FACT (verify; strong for the ledger) | [Translating Cuba](https://translatingcuba.com/sherritt-partners-with-gillon-capital-to-obtain-a-license-to-ship-fuel-to-cuba/) |
+| 1789 Capital (Don Jr. a partner) invested in Vulcan Elements Aug 2025; Pentagon $620M conditional loan Nov 21, 2025; ProPublica says Navarro pushed it; all parties deny political influence | FACT + CLAIM | [ProPublica](https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment), [New Republic](https://newrepublic.com/post/211029/donald-trump-aide-don-jr-company-federal-loan) |
+| Vulcan has anything to do with Cuban cobalt | NO EVIDENCE | Reddit inference only. Vulcan makes rare-earth magnets; nothing links it to Moa |
+| Fanjuls (J. Pepe and Emilia) on the White House ballroom donor list | FACT | [PBS](https://www.pbs.org/newshour/politics/whos-paying-for-trumps-300-million-ballroom) |
+| Fanjuls gave $7M+ to Trump committees/super PACs in the past decade | FACT (secondary) | [Public Citizen](https://www.citizen.org/article/banquet-of-greed-trump-ballroom-donors-feast-on-federal-funds-and-favors/) |
+| Pepe Fanjul hosted a $50M Mar-a-Lago fundraiser on the night of Trump's 2024 conviction | CLAIM ⚠ (single advocacy source) | [Corporate Accountability Lab](https://corpaccountabilitylab.org/calblog/2025/11/12/funds-from-forced-labor-what-the-daily-missed-about-the-fanjuls-donation-to-the-white-house-ballroom) |
+| Story Cowles was Epstein's paralegal | FACT (testimony) | [Raw Story via Miami Herald](https://www.rawstory.com/epstein-paid-deputy-jail-report/) |
+| Cowles is a Fanjul nephew; 159 jail visits; "kompromat" | UNVERIFIED, DO NOT USE | Reddit only |
+| 160th SOAR spotted by a cruise ship heading to Cuba | UNVERIFIED | Only a cruise-ship photo of USS Hershel "Woody" Williams off Cuba ([La Patilla](https://lapatilla.com/2026/12/25/crucero-fotografia-buque-militar-eeuu-costa-cuba/)); Marines/drills at Guantánamo ([Star-Advertiser](https://www.staradvertiser.com/2026/12/22/breaking-news/u-s-holds-drills-near-guantanamo-bay-as-cuba-tensions-rise/)) |
