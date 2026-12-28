@@ -1,0 +1,169 @@
+# Same Water: Draft 2
+
+Live, editable copy: https://claude.ai/artifact/ATpdr7JfmFEVTGVQnyAApm (tab "Draft 2").
+This file is a snapshot from 2026-12-28. If the two differ, the doc wins.
+Sources: see script.md. ⚠ = verify before recording.
+
+## Cold open
+
+[ARCHIVE: Havana harbour at night]
+
+On the night of December 28th, American jets bombed a shipyard in Havana.
+
+The shipyard is called Granma.
+
+*Granma* is a boat. A small yacht that Fidel Castro and eighty-one other men crammed onto in Mexico in 1956, to sail to Cuba and start a revolution.
+
+Seventy years later, almost to the month, the United States bombed a place named after the boat that started the thing it's been trying to end ever since.
+
+In the same harbour where, in 1898, an American battleship blew up and started a war.
+
+## 1. The story you were given
+
+Around two in the morning, Eastern time, F-35s fired from outside Cuban airspace at a naval shipyard in Casablanca.
+
+The White House says the target was Cuba's "offensive drone and missile program." The Defense Secretary says they destroyed air and sea attack drones.
+
+Trump says thirty-two bombs. CBS, quoting officials, says four warehouses. ⚠
+
+Cuba's president says one person was hurt and there was a small fire. He called it "limited but completely unjustified."
+
+The official reason has a hole in it. The AP looked at the photos Trump posted and said you can't tell what those drones could do, or whether they could reach the US at all. And in May, the same officials who leaked the drone story said Cuba is not a 1962-level threat.
+
+So the reason you were given can't carry the weight of the bombs. By morning, everyone had a better one.
+
+[trail off]
+
+## 2. The files
+
+The most popular one is that it's a distraction.
+
+Daniel Goldman, a Democratic congressman, said the strike was a ploy to pull attention away from what's still in the Epstein files. That's his claim, from a political opponent, with no document behind it.
+
+There's an older stack of files on this island too. Lee Harvey Oswald, the summer before Dallas, handed out leaflets in New Orleans for the Fair Play for Cuba Committee. The CIA spent the early sixties trying to kill Castro. Cuba runs through the Kennedy files like a watermark.
+
+So you get a theory where whoever holds the files holds the clock. Bombs fall when the paperwork gets uncomfortable.
+
+Maybe. Nobody outside the room knows.
+
+But that theory needs the bombs to be noise, a loud thing covering a quiet thing. Turn it around. If the bombs are the signal, then the files are the noise, and the theory is what's doing the covering.
+
+[trail off]
+
+## 3. The game
+
+The serious version is the one you'll hear from people in suits.
+
+It starts a year before the bombs. In December 2025 the US began seizing tankers carrying Venezuelan oil to Cuba. On January 3rd it removed Venezuela's president. Cuba runs on imported oil, and the oil stopped.
+
+Then the lights went out. Two island-wide blackouts in March alone. Fuel rationing. Food running short. By May, Bloomberg reported the country had received almost no fuel all year. Hospitals, fridges, water pumps. Around ten million people, in the dark. ⚠
+
+Pressure like that doesn't have to break anything. It just has to keep landing until the thing changes shape. A year of blows, then one small, precise one.
+
+And then the line: no more strikes are planned, unless Cuba hits back, in which case the next one will be "much more powerful and severe."
+
+Read that as a move and it's tidy. The weapon is the next bomb, the one that hasn't fallen. Cuba has to answer, and every answer it has makes things worse for it.
+
+Havana has a few moves of its own. US officials say it has picked up more than three hundred drones from Russia and Iran since 2023, and that Russia and China listen in from the island. ⚠ If that's true, it's a shield. If it's inflated, it's a pretext. Either way, it's useful to somebody.
+
+All of this is real, and you could draw it on a whiteboard. What you won't find on the whiteboard is what anyone's playing for.
+
+## 4. The prize
+
+[B-ROLL: a sugar packet on a café table]
+
+Pick up a sugar packet. In a lot of American diners, it says Domino. ⚠
+
+Domino belongs to the Fanjuls, the family that also owns Florida Crystals. Between their companies, they're behind the biggest cane sugar refiner in the world.
+
+Before 1959 they were a sugar family in Cuba. The revolution took about ninety thousand acres from them, plus mansions and an art collection. Ninety thousand acres is about a hundred and forty square miles. Roughly six Manhattans of cane.
+
+They rebuilt in Florida and became one of the most politically connected families in the country, known for giving to both parties.
+
+On March 16th, Trump was talking to reporters about Cuba's future and named the Fanjuls. He said they want to go back. In the same remarks, he talked about "the honor of taking Cuba." ⚠
+
+In August, the patriarch, Alfonso Fanjul Jr., died in Palm Beach at eighty-nine.
+
+Four months later, the bombs.
+
+[beat]
+
+One family. They're only the face. What they lost is one line in a much older book.
+
+## 5. The ledger
+
+[B-ROLL: an old ledger, pages turning]
+
+1823\. The Monroe Doctrine. Europe, stay out of this hemisphere. Cuba sits ninety miles off Florida.
+
+1898\. The *Maine* explodes in Havana harbour and kills two hundred and sixty-six sailors. The Navy blames a Spanish mine, and within two months the US is at war with Spain.
+
+What actually blew up the *Maine*? Nobody knows. A study in the seventies, led by a Navy admiral, thought it was a fire in the coal bunker. An accident, from the inside. ⚠
+
+Spain loses Cuba. The US doesn't leave.
+
+1901\. The Platt Amendment. US troops will go, but only if Cuba writes into its own constitution that the US can step in whenever it decides to, and gets land for naval bases. That's where Guantánamo comes from. The Cuban delegates fought it, then accepted it fifteen to fourteen, then made it official sixteen to eleven. Washington helped them over the line by promising Cuban sugar a way into the American market.
+
+Independence, written in Washington and paid for in sugar.
+
+For the next half-century, American money owns a lot of the island: mills, land, utilities. ⚠ By the end, the man in charge is Batista.
+
+1959, the revolution. Then July 1960, within days of each other: Eisenhower cuts how much Cuban sugar the US will buy, and Cuba passes Law 851 to nationalise American property. Who moved first depends on who's telling it. In August the American sugar companies are seized, thirty-six mills by Cuba's own count. ⚠ By December, the US buys no Cuban sugar at all.
+
+Then the paperwork. The US government certified five thousand nine hundred and thirteen claims for property lost in Cuba. About one point nine billion dollars, or seven to eight billion with interest. Not one has been settled.
+
+1996\. Helms-Burton. The US can't recognise a Cuban government that hasn't dealt with those claims. The embargo holds until Cuba meets a list of conditions. And anyone whose property was taken can sue the companies using it.
+
+The embargo sounds like a moral position. Read the law, and a lot of it is about who owns what.
+
+That's not a conspiracy. That's a property deed.
+
+## 6. What's under it
+
+Last December, the White House published its national security strategy. It promises to "assert and enforce a 'Trump Corollary' to the Monroe Doctrine." Part two of 1823, with a new name on the cover.
+
+One of its goals is stopping "hostile foreign incursion or ownership of key assets" in this hemisphere.
+
+Ownership. In a document about security.
+
+Then this year. Venezuela's oil changes hands. Cuba's gets cut off. Sanctions on its state oil company in June, more on its energy and finance sectors on December 19th. The bombs on the 28th.
+
+Take away the drones, the files and the moves on the board, and this is what's left: who owns what, and who gets to use force to keep it that way.
+
+The first half of that has a name. Capitalism.
+
+The second half has one too. Empire.
+
+[beat]
+
+Two hundred years, and the same two hands on the island.
+
+## 7. The other side
+
+The strongest argument against all of this is simple. Cuba is poor because of how Cuba is run. A planned economy. Shortages that started decades before this year's oil. A government that jails people who protest.
+
+When it took property in 1960, it took it from Cuban families too, and many of them lost everything for good. If it was your grandmother's house, "empire" isn't the word you'd reach for.
+
+And from Washington, a hostile government ninety miles away, hosting Russian and Chinese listening posts, looks like a real threat.
+
+All of that can be true at the same time. And the island has still never been left alone long enough to find out which part mattered more.
+
+## Close
+
+[B-ROLL: the sugar packet again, torn open into a coffee]
+
+That sugar packet.
+
+The cane in it probably grew in Florida. The family on the label used to grow it in Cuba. And the island they left has been under embargo, partly over that, for longer than you've probably been alive.
+
+People who study conflict have a word for two sides pushing until neither can move. Equilibrium. It sounds like a balance, two equals leaning on each other.
+
+Cuba spent this year in the dark. The ledger's been sitting in plain light the whole time.
+
+Look at it again. One side has been writing in it for two hundred years.
+
+[beat]
+
+The island is the page.
+
+[trail off → black]
