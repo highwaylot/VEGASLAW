@@ -1,6 +1,6 @@
 # 001: Cuba
 
-**Status:** outline v2 drafted (2026-12-28). Script after strike facts settle.
+**Status:** script draft 1 written (2026-12-28). Re-check ⚠ items before recording.
 
 **Topic:** The December 28, 2026 US strikes on Havana harbour, and the year of
 pressure that led to them.
@@ -17,3 +17,5 @@ from Monroe to the Fanjuls.
 - `research/sources.md`: dated timeline with sources and verification status
 - `notes.md`: historical echoes, strategy reads, thesis options
 - `outline.md`: v2, 15–20 min, plus reel cut-downs
+- `script.md`: draft 1 in the channel voice (~16 min)
+- `factcheck.md`: claim ledger
